@@ -330,4 +330,4 @@ Node.js 20 or later. See [CONTRIBUTING.md](CONTRIBUTING.md); report security iss
 
 MIT. See [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://ticketwavehq.com), a UK company (Companies House 17143167).
+Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).

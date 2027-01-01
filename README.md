@@ -1,5 +1,8 @@
 # static-csp
 
+[![CI](https://github.com/TicketWaveHQ/static-csp/actions/workflows/ci.yml/badge.svg)](https://github.com/TicketWaveHQ/static-csp/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](LICENSE)
+
 A strict script policy for static sites, without `'unsafe-inline'`. `static-csp` runs on your build output, hashes every inline script on each page, and writes a `<meta http-equiv="Content-Security-Policy">` at the top of that page's `<head>`. The build fails, with file, line and column, on anything a hash cannot allow: inline event handlers (`onclick=`) and `javascript:` URLs.
 
 It is a zero-dependency Node.js command and ES module. It works on any folder of HTML: Astro, Next.js static export, Eleventy, Hugo, or hand-written pages.
@@ -330,4 +333,4 @@ Node.js 20 or later. See [CONTRIBUTING.md](CONTRIBUTING.md); report security iss
 
 MIT. See [LICENSE](LICENSE).
 
-Maintained by [TicketWave HQ](https://dacros.com/about), a UK company (Companies House 17143167).
+Made and maintained by [Jordan Gilbert](https://ticketwavehq.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) at [TicketWave HQ](https://ticketwavehq.com/about), a UK company (Companies House 17143167).
